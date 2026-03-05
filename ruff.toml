@@ -1,0 +1,10 @@
+# ruff.toml
+line-length = 88
+
+[lint]
+# E/F are standard errors, I adds import sorting (isort)
+select = ["E4", "E7", "E9", "F", "I"]
+ignore = []
+
+# Allow automatic fixing for all enabled rules
+fixable = ["ALL"]

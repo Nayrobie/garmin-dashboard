@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Poetry / Virtual Env ---
+.venv/
+venv/
+ENV/
+
+# --- Environment & Security ---
+.env
+session.json
+garmin_tokens_*.json
+
+# --- DB ---
+*.db
+*.sqlite3
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- Garmin Data Files ---
+*.fit
